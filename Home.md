@@ -11,3 +11,11 @@ Week 2
 
 Week 3
        - Learned about CSS, syntax and rules
+CSS can reference different HTML elements by: Tags, ID reference and a class reference.
+Colors use RGB values.
+Size use pixels, em (size of the font multiplied by a specified number em) or a percentage.
+Text can be aligned right,  left or center.
+Floats can be right or left.
+Vertical alignment must be top, middle or bottom.
+Fonts can be any specific font or family, fonts can be downloaded.
+Important to consider fixed layout or fluid layout for styling elements.
