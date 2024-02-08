@@ -19,3 +19,9 @@ Floats can be right or left.
 Vertical alignment must be top, middle or bottom.
 Fonts can be any specific font or family, fonts can be downloaded.
 Important to consider fixed layout or fluid layout for styling elements.
+
+There are three ways to apply CSS to HTML elements:
+Inline CSS: Used for single HTML element.
+Example: <p style="color:red;"> some text </p>
+Internal CSS:
+External CSS: 
