@@ -8,3 +8,6 @@ Week 1
 Week 2 
        - Learned about html document structure, attributes and elements.
        - Created personal webpage by utilizing the new knowledge of html.
+
+Week 3
+       - Learned about CSS, syntax and rules
