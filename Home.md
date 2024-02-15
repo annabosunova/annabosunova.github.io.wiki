@@ -74,3 +74,4 @@ mm (Millimeters): A metric unit of length equal to one thousandth of a meter.
 in (Inches): A unit of length equal to 1/12 of a foot and 1/36 of a yard.  
 fr (Fractional unit): Represents a fraction of the available space in the grid container.  
 
+clamp(min, preferred, max) used to specify a value within the range. 
