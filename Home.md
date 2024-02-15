@@ -24,7 +24,8 @@ There are three ways to apply CSS to HTML elements:
 Inline CSS: Used for single HTML element.  
 Example: <p style="color:red;"> some text </p>. 
 Internal CSS:  
-External CSS:  
+External CSS:    
+
 Week 4.  
        - Learned about Flexbox. 
 display:flex; - creates two invisible axis main axis and cross axis,  
@@ -58,5 +59,18 @@ to create a gap between wrapped elements,
 property gap is used,  
 for example: gap: 1em;  
 
-
+CSS Unit Descriptions:  
+px (Pixels): A single dot on a screen. Absolute unit.  
+% (Percentage): Represents a percentage of the parent element's size.  
+em (Relative to the font-size of the element): The font-size of the current element.  
+rem (Relative to the font-size of the root element): The font-size of the root element (html).  
+vw (Viewport width): Represents 1% of the viewport's width.  
+vh (Viewport height): Represents 1% of the viewport's height.  
+ch (Width of the "0" (zero) character in the element's font): The width of the "0" character in the element's font.  
+ex (Height of the "x" character in the element's font): The height of the "x" character in the element's font.  
+pt (Points, 1/72 of an inch): Commonly used in print media, equals 1/72 of an inch.  
+cm (Centimeters): A metric unit of length equal to one hundredth of a meter.  
+mm (Millimeters): A metric unit of length equal to one thousandth of a meter.  
+in (Inches): A unit of length equal to 1/12 of a foot and 1/36 of a yard.  
+fr (Fractional unit): Represents a fraction of the available space in the grid container.  
 
