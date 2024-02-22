@@ -77,7 +77,23 @@ fr (Fractional unit): Represents a fraction of the available space in the grid c
 clamp(min, preferred, max) used to specify a value within the range. 
 
 Week 5
-DOM manipulation
+What is a DOM, DOM manipulation. 
+
+DOM - Document Object Model. 
+It is a JavaScript object that represents the page you see in the web browser and provides you with an API to interact with it.  
+When HTML document is loaded web browser constructs the DOM and represent is as a tree structure. 
+JavaScript can access the DOM to dynamically change its structure, content and style. 
+ 
+To access the elements of html document we can do the following:  
+document.getElementById("ID"); (document is an object)
+document.getElementByClass("className");  
+
+To change some of the elements of the object we can do the following:  
+document.element = "new-value"; to assign a new value
+document.element.style.color = "color"; - to change the style of the element
+
+Examples:  
+
 const body = document.body // assign dom element (html element to a variable body which can be used to select or add objects)
 append - adds elements(nodes) to the specified element, can add multiple elements
 appendChild - does the same thing but cannot add strings because it is not a node. Can only append one thing at a time.
