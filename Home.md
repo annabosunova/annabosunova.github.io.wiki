@@ -75,3 +75,90 @@ in (Inches): A unit of length equal to 1/12 of a foot and 1/36 of a yard.
 fr (Fractional unit): Represents a fraction of the available space in the grid container.  
 
 clamp(min, preferred, max) used to specify a value within the range. 
+
+Week 5
+DOM manipulation
+const body = document.body // assign dom element (html element to a variable body which can be used to select or add objects)
+append - adds elements(nodes) to the specified element, can add multiple elements
+appendChild - does the same thing but cannot add strings because it is not a node. Can only append one thing at a time.
+use example: body.append(“Hello World”)
+
+To create a DOM/HTML element:
+document.createElement(‘element’)
+Example:
+document.createElement(‘div’)
+
+To be able to manipulate with the created element we declare a variable and assign the above example to it:
+const div = document.createElement(‘div’)
+
+Then we have to add the created element to the HTML page:
+body.append(div) - this will add div to the body of our html page
+or
+body.appendChild(div)
+
+To add text to the html element:
+html-element.innerText = “Add Text” - Prints text with all the styling applied 
+or
+html-element.textContent = “Add Text” - Prints text as it is
+The difference noticeable when you are trying to access them via console.log 
+
+example:
+div.innerText = “Hello World”
+
+To remove element from the html page we can use:
+remove() can be used directly by specifying the element, e.q.
+const element = document.querySelector(“#id_of_the_element)
+element.remove()
+
+removeChild() cannot be used directly by calling the element you want to delete
+e.q. 
+const div = document.querySelector(“div”)
+const element = document.querySelector(“#element”) - element referenced by id
+
+div.removeChild(element)
+or
+div.remove(element) - but it is easier to directly access the element and remove it
+
+In HTML, besides the commonly used input types like text, checkbox, radio, and submit, there are several other input types available for various purposes. Here's a list of some of the commonly used ones:
+
+1. button: Creates a clickable button, but does not submit the form data.
+
+2. color: Provides a color picker interface for selecting a color.
+
+3. date: Allows the user to select a date from a calendar interface.
+
+4. datetime-local: Allows the user to select both a date and a time, without time zone information.
+
+5. email: Validates that the entered text is in the form of an email address.
+
+6. file: Displays a file input field, allowing users to upload files from their device.
+
+7. hidden: Hides the input from the user interface, but its value can still be submitted with the form data.
+
+8. image: Similar to the submit button, but it submits the form and includes the coordinates of where the user clicked on the image as form data.
+
+9. month: Allows the user to select a month and year from a dropdown menu.
+
+10. number: Restricts input to numeric values, with optional min and max attributes to define a range.
+
+11. password: Hides the entered text, commonly used for password inputs.
+
+12. range: Allows users to select a numeric value from within a specified range.
+
+13. reset: Resets the form to its initial state when clicked, clearing entered data.
+
+14. search: Represents a text field for entering search strings.
+
+15. tel: Validates that the entered text is in the form of a telephone number.
+
+16. time: Allows the user to select a time (hours, minutes, and optionally seconds).
+
+17. url: Validates that the entered text is in the form of a URL.
+
+18. week: Allows the user to select a week and year from a dropdown menu.
+
+
+
+
+
+
