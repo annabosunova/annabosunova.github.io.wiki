@@ -173,6 +173,84 @@ In HTML, besides the commonly used input types like text, checkbox, radio, and s
 
 18. week: Allows the user to select a week and year from a dropdown menu.
 
+Week 6
+State - the values of all variables your app is working with at any given point
+React is open source
+To create new react app:
+nam init react-app firstapp 
+cd firstapp
+npm start - will open new window in the browser with the address bar pointing to localhost:3000 with the react app
+Does not use inheritance, use composition instead
+Flexible, great for customisation, complex UIs, great for code reusability
+Entire website in react is a collection of components.
+SPA - a technology that loads a single web page and performs updates to the DOM on this single web page based on user interaction with this webpage.
+React allows developers to build SPAs.
+
+Components 
+are reusable, used multiple times and easily inserted anywhere where needed
+can exist within the same space independently from each other
+many developers can work on the same project without interfering with the code of other developers components
+high performance rendering
+React uses virtual DOM to update browser DOM only when needed.
+React app must have at least one component - Root component.
+Root component may include header, sidebar, main
+
+React is scripted using special syntax - JSX (JavaScript XML). It is known as syntax extension to JavaScript.  
+All react components names that use JSX syntax must start with the capital letter i.e “Heading.js”.
+React treats lowercase components as regular html elements.
+For react code to be understood by a browser we need to transpile JSX code to plain JavaScript 
+
+React structure:
+node_modules
+public: contains all visible elements on the page
+src: all essential files to run react application
+	index.js - the most important file in the src folder - imports everything that this react app needs to function 
+	app.js - render the root components of the app
+
+	app.css - contains the styles for the app.js component
+	index.css - contains the styles for the entire app
+App.test.js - 
+setupTest.js - Files related to the App performance and testing
+reportWebVitals.js -  
+
+	logo.svg - displayed on the start page of the default app
+
+Component - small piece of functionality 
+Module - series of components
+
+import ComponentName from ‘./ComponentName.js’- imports components 
+export -exports component
+
+props - special react object that works in a similar way to a JavaScript object and its property can be accessed by ‘.’ notation.
+Allow to pass data between components 
+Sends data from root component to a child(s) components not vice versa.
+Example Usage:
+
+Index.js
+import React from ‘react’;
+import ReactDom from ‘react-dom/client’;
+import App from ‘./App.js’;
+
+ReactDOM.createRoot(
+	document.querySelector(‘#root’)
+).render(<App title = “Welcome” />)
+
+
+App.js
+import React from ‘react’;
+export function App(props) {
+	return (
+		<h1>{props.title}</h1>
+	);
+);
+
+
+
+Pure function - is the function that will always return the same output for the same argument values that are passed in.
+When declaring a component using props it must never modify its own props.  
+ Developers use props when they want the app data to be dynamic.  
+
+
 
 
 
