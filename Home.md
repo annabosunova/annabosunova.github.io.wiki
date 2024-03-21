@@ -252,7 +252,7 @@ When declaring a component using props it must never modify its own props.
 
 Week 10
 Node.js is the sever side component of JavaScript, a runtime environment. Allows to write JavaScript on a server.   
-Using Node.js can improve application performance.  
+Using Node.js can improve application performance. Node is commonly used to build back end services also called APIs.  
 Node does not have window object.  
 It does have global object.  
 In node every file is a module. Variables and functions defined in that module are scoped to that module.They are not available outside of that module. 
@@ -264,9 +264,9 @@ Reusable.
 import() and require() statements are used to call a module or a package into an external application.  
 The require() statement can be called from anywhere in the app code, is bund dynamically and is synchronous.  
 The import() can only be called at the beginning of a file, is bound statically, and is asynchronous.  
-V9 - is the most famous JavaScript engine.  
+V8 - is the most famous JavaScript engine.  
 NPM - Node Package Manager. 
-
+A callback function is a function that is passed as an argument to another function, to be executed later once the asynchronous operation is completed or some condition is met. Callback functions are a fundamental concept in asynchronous programming in JavaScript, particularly in Node.js where much of the I/O operations are non-blocking and asynchronous.  
 
 
 
