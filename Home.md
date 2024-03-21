@@ -250,7 +250,7 @@ Pure function - is the function that will always return the same output for the 
 When declaring a component using props it must never modify its own props.  
  Developers use props when they want the app data to be dynamic.   
 
-Week 10
+Week 10. 
 Node.js is the sever side component of JavaScript, a runtime environment. Allows to write JavaScript on a server.   
 Using Node.js can improve application performance. Node is commonly used to build back end services also called APIs.  
 Node does not have window object.  
