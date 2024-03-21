@@ -248,8 +248,24 @@ export function App(props) {
 
 Pure function - is the function that will always return the same output for the same argument values that are passed in.
 When declaring a component using props it must never modify its own props.  
- Developers use props when they want the app data to be dynamic.  
+ Developers use props when they want the app data to be dynamic.   
 
+Week 10
+Node.js is the sever side component of JavaScript, a runtime environment. Allows to write JavaScript on a server.   
+Using Node.js can improve application performance.  
+Node does not have window object.  
+It does have global object.  
+In node every file is a module. Variables and functions defined in that module are scoped to that module.They are not available outside of that module. 
+Express.js is a framework that helps build Node.js applications.  
+Express.js simplifies application development on Node.js. 
+In Node.js modules are files containing related, encapsulated JavaScript code that serves a single purpose.  
+Can be a single file or a folder containing files.  
+Reusable.  
+import() and require() statements are used to call a module or a package into an external application.  
+The require() statement can be called from anywhere in the app code, is bund dynamically and is synchronous.  
+The import() can only be called at the beginning of a file, is bound statically, and is asynchronous.  
+V9 - is the most famous JavaScript engine.  
+NPM - Node Package Manager. 
 
 
 
