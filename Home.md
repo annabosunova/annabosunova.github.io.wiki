@@ -269,6 +269,218 @@ NPM - Node Package Manager.
 A callback function is a function that is passed as an argument to another function, to be executed later once the asynchronous operation is completed or some condition is met. Callback functions are a fundamental concept in asynchronous programming in JavaScript, particularly in Node.js where much of the I/O operations are non-blocking and asynchronous.  
 
 
+Week 11
+Node.js basics
+Like javascript nod.js have a global object. in javascript it’s called window, in node it’s called global. Global object includes some methods that are available for use in node by default.
+setTimeout(callback, delay[, ...args]): Schedules a callback function to be executed once after the specified delay (in milliseconds).
+
+
+setTimeout(() => {
+    console.log('This message will be printed after 1000 milliseconds');
+}, 1000);
+b
+
+setInterval(callback, delay[, ...args]): Schedules a callback function to be executed repeatedly after every specified delay (in milliseconds).
+
+setInterval(() => {
+    console.log('This message will be printed every 2000 milliseconds');
+}, 2000);
+
+clearTimeout(timeoutObject): Cancels a timeout previously established by setTimeout().
+const timeout = setTimeout(() => {
+    console.log('This message will not be printed');
+}, 1000);
+
+clearTimeout(timeout); // Cancels the timeout
+
+clearInterval(intervalObject): Cancels a recurring callback previously established by setInterval().
+const interval = setInterval(() => {
+    console.log('This message will not be printed repeatedly');
+}, 2000);
+
+clearInterval(interval); // Cancels the interval
+
+console: Provides methods to write to the console.
+
+console.log('This is a log message');
+console.error('This is an error message');
+
+process: Provides information and control over the Node.js process.
+
+console.log(process.pid); // Prints the process ID
+console.log(process.cwd()); // Prints the current working directory
+
+require(module): Used to import modules.
+const fs = require('fs');
+
+Modules:
+If we have separate files and we want to import something from another file inside a different module we have to use require method.
+for example we have two files people.js and modules.js
+people.js
+const people = [‘anna’,’alex’];
+
+console.log(people);
+
+module.exports=people; - we tell the program to export a particular thing - people
+
+modules.js:
+const x = require(‘./people); - we use require statement  to import people.js to modules.js module, we write relative path to people.js
+
+console.log(x); will output whatever we exported from people.js module, if we didn’t export anything it will be an empty object.
+
+
+if we want to export multiple objects:
+
+people.js
+const people = [‘anna’,’alex’];
+const ages = [20,15]’
+
+console.log(people);
+
+module.exports= {
+people, ages
+};  - we tell the program to export multiple objects 
+
+modules.js:
+const x = require(‘./people); - we use require statement  to import people.js to modules.js module, we write relative path to people.js
+
+console.log(x); will output whatever we exported from people.js module, if we didn’t export anything it will be an empty object
+
+another way:
+console.log(x.people,x.ages)
+
+now node modules command will print out two objects people and ages
+
+
+if we have multiple objects exported from the module but we want to import only one of those we can specify this object name in the file we want to import it to:
+const { objectName } = require(‘./people’);
+
+console.log(people);
+
+
+In Node.js, you can interact with the file system using the built-in fs module. This module provides various methods for working with files and directories. Below are some common tasks along with examples:
+
+Reading from a file: 
+const fs = require('fs');
+
+// Asynchronous read
+fs.readFile('example.txt', 'utf8', (err, data) => {
+    if (err) {
+        console.error('Error reading file:', err);
+        return;
+    }
+    console.log('File content:', data);
+});
+
+// Synchronous read
+try {
+    const data = fs.readFileSync('example.txt', 'utf8');
+    console.log('File content (sync):', data);
+} catch (err) {
+    console.error('Error reading file (sync):', err);
+}
+
+Writing to a file:
+const fs = require('fs');
+
+const content = 'Hello, World!';
+
+// Asynchronous write
+fs.writeFile('example.txt', content, (err) => {
+    if (err) {
+        console.error('Error writing to file:', err);
+        return;
+    }
+    console.log('File write successful.');
+});
+
+// Synchronous write
+try {
+    fs.writeFileSync('example_sync.txt', content);
+    console.log('File write successful (sync).');
+} catch (err) {
+    console.error('Error writing to file (sync):', err);
+}
+Appending to a file:
+
+const fs = require('fs');
+
+const content = 'Hello, World!';
+
+// Asynchronous write
+fs.writeFile('example.txt', content, (err) => {
+    if (err) {
+        console.error('Error writing to file:', err);
+        return;
+    }
+    console.log('File write successful.');
+});
+
+// Synchronous write
+try {
+    fs.writeFileSync('example_sync.txt', content);
+    console.log('File write successful (sync).');
+} catch (err) {
+    console.error('Error writing to file (sync):', err);
+}
+
+Deleting a file
+
+const fs = require('fs');
+
+// Asynchronous delete
+fs.unlink('example.txt', (err) => {
+    if (err) {
+        console.error('Error deleting file:', err);
+        return;
+    }
+    console.log('File deleted successfully.');
+});
+
+// Synchronous delete
+try {
+    fs.unlinkSync('example_sync.txt');
+    console.log('File deleted successfully (sync).');
+} catch (err) {
+    console.error('Error deleting file (sync):', err);
+}
+
+Check if file exist:
+const fs = require('fs');
+
+// Asynchronous file existence check
+fs.access('example.txt', fs.constants.F_OK, (err) => {
+    if (err) {
+        console.error('File does not exist.');
+        return;
+    }
+    console.log('File exists.');
+});
+
+// Synchronous file existence check
+try {
+    fs.accessSync('example_sync.txt', fs.constants.F_OK);
+    console.log('File exists (sync).');
+} catch (err) {
+    console.error('File does not exist (sync).');
+}
+
+make directories 
+if(!fs.existsSync(‘./assets’)) {
+fs.mkdir(‘./assets’,(err) => {
+if(err) {
+console.log(err);
+}
+console.log(‘folder created’);
+});
+} else {
+fs.rmdir(‘./assets’,(err) => {
+if(err)  {
+console.log(err)
+}
+console.log(‘folder deleted’);
+})
+)
 
 
 
